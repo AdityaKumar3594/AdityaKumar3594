@@ -1,80 +1,88 @@
-# 💫 About Me:
+<div align="center">
 
-💡 AI Engineer passionate about building intelligent applications using Generative AI, NLP, FastAPI, and scalable backend systems.
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=700&lines=%24+whoami;Aditya+Kumar;%24+what+i+build;AI+agents+that+actually+write+code;%24+status;Open+to+SDE+%2F+AI+roles" alt="Typing SVG" />
 
-🚀 Building AI-powered products using LLMs, PyTorch, FastAPI, and modern full-stack technologies.
+### I build AI agents that actually write code, and ship them live.
 
-🏆 Competitive programmer with 400+ LeetCode problems solved and strong interest in Agentic AI & RAG systems.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aditya-kumar-snu/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://3-d-portfolio-coral-beta.vercel.app/)
+[![Instagram](https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/aditya_1_nishad)
+[![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:camp25674@gmail.com)
 
----
-
-## 🌐 Socials:
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/aditya-kumar-snu/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square\&logo=gmail\&logoColor=white)](mailto:camp25674@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-121011?style=flat-square\&logo=github\&logoColor=white)](https://github.com/AdityaKumar3594)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square\&logo=leetcode\&logoColor=black)](https://leetcode.com/)
+</div>
 
 ---
 
-# 💻 Tech Stack
+```bash
+$ aditya --status
+> Role        : Fresher SDE / AI Engineer
+> Building    : AI agents, RAG systems
+> Capstone    : Cricket ball detection and tracking
+> Open to     : SDE / AI roles and internships
+> Location    : India
+```
 
-### Languages
+## `$ ls ./projects`
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square\&logo=cplusplus\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square\&logo=css3\&logoColor=white)
+### 🤖 Codo
+Browser IDE where a LangGraph agent edits real files, not just chat replies.
+`LangGraph` `React` `Node.js` · [View Repository](https://github.com/AdityaKumar3594/Codo)
 
-### Frameworks & Libraries
+### ⚙️ Automate AI
+AI automation agent that connects Gmail, Google Calendar, and Instagram to execute real tasks, with human approval before sending emails, creating events, or publishing posts.
+`LangGraph` `Express` `MongoDB` `OAuth` `Human-in-the-loop`
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square\&logo=react\&logoColor=61DAFB)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square\&logo=fastapi\&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square\&logo=nodedotjs\&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square\&logo=express\&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=flat-square\&logo=tailwind-css\&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square\&logo=streamlit\&logoColor=white)
+### 🌫️ Nighttime Dehazing — NTIRE 2026
+Image dehazing model scoring **20.45 dB PSNR** on the hidden test set.
+`PyTorch` `Computer Vision` · [View Repository](https://github.com/AdityaKumar3594/Dehazing---NTIRE-2026)
 
-### AI / ML
+## `$ cat skills.json`
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square\&logo=pytorch\&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square\&logo=tensorflow\&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square\&logo=scikitlearn\&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square\&logo=numpy\&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square\&logo=pandas\&logoColor=white)
+```json
+{
+  "frontend": ["React", "HTML5", "CSS3", "Streamlit"],
+  "backend": ["Node.js", "Express", "FastAPI", "REST APIs", "JWT"],
+  "ai": ["LangChain", "LangGraph", "PyTorch", "RAG", "FAISS", "BM25", "Ollama"],
+  "database": ["MongoDB", "MySQL", "Redis"],
+  "tools": ["Git", "Docker"]
+}
+```
 
-### Databases & Cloud
+<div align="center">
 
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square\&logo=mongodb\&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square\&logo=google-cloud\&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square\&logo=amazon-aws\&logoColor=white)
+![React](https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-000000?style=flat-square&logo=node.js&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-000000?style=flat-square&logo=fastapi&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-000000?style=flat-square&logo=pytorch&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-000000?style=flat-square&logo=langchain&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-000000?style=flat-square&logo=mongodb&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-000000?style=flat-square&logo=docker&logoColor=white)
 
-### Tools
+</div>
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square\&logo=postman\&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square\&logo=vercel\&logoColor=white)
+## `$ github --stats`
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=AdityaKumar3594&theme=dark&hide_border=true&background=000000&ring=ffffff&fire=ffffff&currStreakLabel=ffffff" />
+
+</div>
+
+## `$ ./contribution-snake`
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/AdityaKumar3594/AdityaKumar3594/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
+</div>
 
 ---
 
-# 📊 GitHub Stats:
+```bash
+$ contact --aditya
+> Email    : camp25674@gmail.com
+> LinkedIn : linkedin.com/in/aditya-kumar-snu
+> Status   : Available for opportunities
+```
 
-![](https://github-readme-stats.vercel.app/api?username=AdityaKumar3594\&theme=tokyonight\&hide_border=true\&include_all_commits=true\&count_private=true)
-
-![](https://streak-stats.demolab.com?user=AdityaKumar3594\&theme=tokyonight\&hide_border=true)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=AdityaKumar3594\&theme=tokyonight\&hide_border=true\&layout=compact)
-
-
----
-
-### ✍️ Random Dev Quote
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal\&theme=tokyonight)
-
----
-
-![](https://komarev.com/ghpvc/?username=AdityaKumar3594\&style=flat-square\&color=blueviolet)
+<div align="center">
+  <sub>Built, broken, debugged, and shipped by Aditya Kumar.</sub>
+</div>
