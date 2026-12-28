@@ -74,6 +74,13 @@ Image dehazing model scoring **20.45 dB PSNR** on the hidden test set.
   <img src="https://raw.githubusercontent.com/AdityaKumar3594/AdityaKumar3594/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
 </div>
 
+### 🐟 My Koi Pond
+
+> 1 commit this year = 1 koi. The pond resets every January.
+
+![My Koi Pond](./pond.svg)
+
+
 ---
 
 ```bash
