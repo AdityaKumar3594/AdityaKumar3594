@@ -76,7 +76,6 @@ Image dehazing model scoring **20.45 dB PSNR** on the hidden test set.
 
 ### 🐟 My Koi Pond
 
-> 1 commit this year = 1 koi. The pond resets every January.
 
 ![My Koi Pond](./pond.svg)
 
